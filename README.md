@@ -32,24 +32,6 @@ The codebase was reorganized into a small library-oriented structure to make the
 - pulse output generation on a dedicated output pin
 - modular source organization with separate application and display logic
 
-## Project Structure
-
-```bash
-├── include/
-│   ├── app_config.h
-│   ├── display.h
-│   └── pulse_generator.h
-├── src/
-│   ├── display.c
-│   ├── main.c
-│   └── pulse_generator.c
-├── docs/
-│   └── hardware-notes.md
-├── .gitignore
-├── LICENSE
-└── README.md
-```
-
 ## Modules
 
 ### [`display`](include/display.h)
@@ -93,7 +75,3 @@ Centralizes hardware mapping and firmware constants such as:
 The original source provided for this refactor has **three active digit-select lines mapped in firmware**. A fourth digit can be added later by extending the hardware mapping and refresh routine.
 
 The decrement input is also left as an optional expansion point because the original implementation did not provide an active decrement pin mapping.
-
-## Author
-
-[**Daniel Gier Arndt**](https://github.com/DanielArndt0)
