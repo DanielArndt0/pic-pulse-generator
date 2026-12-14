@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [mcc-embedded/pic-pulse](https://github.com/mcc-embedded/pic-pulse). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # Pulse Generator for PIC
 
 A pulse generator firmware example for the [**PIC16F648A**](docs/PIC16F648A.pdf) using **MikroC PRO** and a multiplexed seven-segment display interface.
